@@ -37,7 +37,7 @@ function cnino
 }
 
 echo > $CFG_DATNYVEI
-cnino pid_file "\"$PID_DATNYVEI\"
+cnino pid_file "\"$PID_DATNYVEI\""
 cnino server_name "\"$KIBYSEHU\""
 cnino public_baseurl "\"$BASEURL\""
 
