@@ -59,7 +59,7 @@ EOF
 
 cnino "    database" "$DB_DATNYVEI"
 cnino log_config "$LOGCFG_DATNYVEI"
-cnino media_store_path" "$MSP_DATNYVEI"
+cnino media_store_path "$MSP_DATNYVEI"
 
 cat <<EOF >> $CFG_DATNYVEI
 signing_key_path: "/etc/matrix-synapse/homeserver.signing.key"
