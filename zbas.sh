@@ -1,13 +1,16 @@
 case "$(uname -s)" in
 	"Linux")
+		PID_DATNYVEI="/var/run/matrix-synapse.pid";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
+		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
-cat <<EOF > $CFG_DATNYVEI
 
-pid_file: "/var/run/matrix-synapse.pid"
+echo "pid_file: \"$PID_DATNYVEI\"" > CFG_DATNYVEI;
+
+cat <<EOF >> $CFG_DATNYVEI
 listeners:
   - bind_addresses:
     - ::1
