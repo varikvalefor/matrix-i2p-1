@@ -1,3 +1,4 @@
+
 read KIBYSEHU?"homeserver FQDN: "
 read BASEURL?"base URL: "
 read HTTP_PROXY?"HTTP proxy address: "
@@ -17,10 +18,15 @@ case "$(uname -s)" in
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
+function cnino
+{
+	echo "$1: $2" >> $CFG_DATNYVEI;
+}
 
-echo "pid_file: \"$PID_DATNYVEI\"" > $CFG_DATNYVEI;
-echo "server_name: \"$KIBYSEHU\"" >> $CFG_DATNYVEI;
-echo "public_baseurl: \"$BASEURL\"" >> $CFG_DATNYVEI;
+echo > $CFG_DATNYVEI
+cnino pid_file "\"$PID_DATNYVEI\"
+cnino servern_name "\"$KIBYSEHU\""
+cnino public_baseurl "\"$BASEURL\""
 
 cat <<EOF >> $CFG_DATNYVEI
 listeners:
