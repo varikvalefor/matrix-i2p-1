@@ -8,14 +8,14 @@ case "$(uname -s)" in
 		LOGCFG_DATNYVEI="/etc/matrix-synapse/log.yaml";
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
 		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
- 		SKP_DATNYVEI="/etc/matrix-synapse/homeserver.signing.key";
+		SKP_DATNYVEI="/etc/matrix-synapse/homeserver.signing.key";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		DB_DATNYVEI="/var/synapse/homeserver.db";
 		read LOGCFG_DATNYVEI?"log_config: ";
 		MSP_DATNYVEI="/var/synapse/media_store";
- 		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
+		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
