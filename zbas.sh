@@ -76,5 +76,5 @@ serve_server_wellknown: true
 
 EOF
 
-echo "http_proxy: $HTTP_PROXY" >> CFG_DATNYVEI
-echo "https_proxy: $HTTP_PROXY" >> CFG_DATNYVEI
+cnino http_proxy "$HTTP_PROXY"
+cnino https_proxy "$HTTP_PROXY"
