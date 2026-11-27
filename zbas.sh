@@ -57,9 +57,9 @@ database:
   args:
 EOF
 
-echo "    database: $DB_DATNYVEI" >> $CFG_DATNYVEI
-echo "log_config: $LOGCFG_DATNYVEI" >> $CFG_DATNYVEI
-echo "media_store_path: $MSP_DATNYVEI" >> $CFG_DATNYVEI
+cnino "    database" "$DB_DATNYVEI"
+cnino log_config "$LOGCFG_DATNYVEI"
+cnino media_store_path" "$MSP_DATNYVEI"
 
 cat <<EOF >> $CFG_DATNYVEI
 signing_key_path: "/etc/matrix-synapse/homeserver.signing.key"
