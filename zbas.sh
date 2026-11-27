@@ -1,4 +1,3 @@
-
 read KIBYSEHU?"homeserver FQDN: "
 read BASEURL?"base URL: "
 read HTTP_PROXY?"HTTP proxy address: "
