@@ -33,7 +33,7 @@ openssl req\
 	-nodes\
 	-keyout $CERT_PAMOI.key\
 	-out $CERT_PAMOI.crt \
-	-subj "/CN=example.com"
+	-subj "/CN=$KIBYSEHU"
 
 function cnino
 {
