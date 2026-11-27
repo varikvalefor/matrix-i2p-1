@@ -19,7 +19,7 @@ esac;
 
 
 echo "pid_file: \"$PID_DATNYVEI\"" > $CFG_DATNYVEI;
-echo "server_name: \"$KIBYSEHU\"" >> CFG_DATNYVEI;
+echo "server_name: \"$KIBYSEHU\"" >> $CFG_DATNYVEI;
 echo "public_baseurl: \"$BASEURL\"" >> CFG_DATNYVEI;
 
 cat <<EOF >> $CFG_DATNYVEI
