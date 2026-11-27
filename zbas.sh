@@ -5,9 +5,11 @@ read HTTP_PROXY?"HTTP proxy address: "
 case "$(uname -s)" in
 	"Linux")
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
+		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
+		DB_DATNYVEI="/var/synapse/homeserver.db";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
@@ -44,7 +46,11 @@ federation:
 database:
   name: sqlite3
   args:
-    database: /var/lib/matrix-synapse/homeserver.db
+EOF
+
+echo "    database: $DB_DATNYVEI" >> $CFG_DATNYVEI
+
+cat <<EOF >> $CFG_DATNYVEI
 log_config: "/etc/matrix-synapse/log.yaml"
 media_store_path: /var/lib/matrix-synapse/media
 signing_key_path: "/etc/matrix-synapse/homeserver.signing.key"
