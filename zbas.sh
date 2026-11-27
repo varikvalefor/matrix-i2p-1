@@ -9,6 +9,7 @@ case "$(uname -s)" in
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
 		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
 		SKP_DATNYVEI="/etc/matrix-synapse/homeserver.signing.key";
+		CERT_PAMOI="/etc/matrix-synapse/kibysehu";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
@@ -16,6 +17,7 @@ case "$(uname -s)" in
 		read LOGCFG_DATNYVEI?"log_config: ";
 		MSP_DATNYVEI="/var/synapse/media_store";
 		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
+		CERT_PAMOI="/var/synapse/kibysehu";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
@@ -71,8 +73,12 @@ trusted_key_servers:
 federation_verify_certificates: false
 federation_certificate_verification_whitelist:
   - "*.i2p"
-tls_private_key_path: "/etc/matrix-synapse/liteserv.key"
-tls_certificate_path: "/etc/matrix-synapse/liteserv.crt"
+EOF
+
+cnino tls_private_key_path "\"$CERT_PAMOI.key\""
+cnino tls_certificate_path "\"$CERT_PAMOI.crt\""
+
+CAT <<EOF >> /$CFG_DATNYVEI
 accept_keys_insecurely: true
 serve_server_wellknown: true
 
