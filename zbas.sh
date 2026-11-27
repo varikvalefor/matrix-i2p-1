@@ -1,3 +1,6 @@
+# *** ni'o na mulno pe'a ***
+# .i la .varik. na co'e ja stidi lo nu jundi
+
 read KIBYSEHU?"homeserver FQDN: "
 read BASEURL?"base URL: "
 read HTTP_PROXY?"HTTP proxy address: "
