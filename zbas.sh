@@ -7,11 +7,13 @@ case "$(uname -s)" in
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
 		LOGCFG_DATNYVEI="/etc/matrix-synapse/log.yaml";
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
+		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		DB_DATNYVEI="/var/synapse/homeserver.db";
 		read LOGCFG_DATNYVEI?"log_config: ";
+		MSP_DATNYVEI="/var/synapse/media_store";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
@@ -52,9 +54,9 @@ EOF
 
 echo "    database: $DB_DATNYVEI" >> $CFG_DATNYVEI
 echo "log_config: $LOGCFG_DATNYVEI" >> $CFG_DATNYVEI
+echo "media_store_path: $MSP_DATNYVEI" >> $CFG_DATNYVEI
 
 cat <<EOF >> $CFG_DATNYVEI
-media_store_path: /var/lib/matrix-synapse/media
 signing_key_path: "/etc/matrix-synapse/homeserver.signing.key"
 trusted_key_servers:
   - server_name: matrix.varikvalefor.i2p
