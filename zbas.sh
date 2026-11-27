@@ -1,5 +1,6 @@
 read KIBYSEHU?"homeserver FQDN: "
 read BASEURL?"base URL: "
+read HTTP_PROXY?"HTTP proxy address: "
 
 case "$(uname -s)" in
 	"Linux")
@@ -56,8 +57,9 @@ federation_certificate_verification_whitelist:
 tls_private_key_path: "/etc/matrix-synapse/liteserv.key"
 tls_certificate_path: "/etc/matrix-synapse/liteserv.crt"
 accept_keys_insecurely: true
-http_proxy: http://127.0.0.1:4444
-https_proxy: http://127.0.0.1:4444
 serve_server_wellknown: true
 
 EOF
+
+echo "http_proxy: $HTTP_PROXY" >> CFG_DATNYVEI
+echo "https_proxy: $HTTP_PROXY" >> CFG_DATNYVEI
