@@ -88,7 +88,7 @@ EOF
 cnino tls_private_key_path "\"$CERT_PAMOI.key\""
 cnino tls_certificate_path "\"$CERT_PAMOI.crt\""
 
-CAT <<EOF >> /$CFG_DATNYVEI
+cat <<EOF >> /$CFG_DATNYVEI
 accept_keys_insecurely: true
 serve_server_wellknown: true
 
