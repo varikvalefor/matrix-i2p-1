@@ -21,6 +21,16 @@ case "$(uname -s)" in
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
+openssl req\
+	-newkey rsa:8192\
+	-x509\
+	-sha256\
+	-days 3650\
+	-nodes\
+	-keyout $CERT_PAMOI.key\
+	-out $CERT_PAMOI.crt \
+	-subj "/CN=example.com"
+
 function cnino
 {
 	echo "$1: $2" >> $CFG_DATNYVEI;
