@@ -1,3 +1,5 @@
+read KIBYSEHU?"homeserver FQDN: "
+
 case "$(uname -s)" in
 	"Linux")
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
@@ -9,6 +11,7 @@ esac;
 
 
 echo "pid_file: \"$PID_DATNYVEI\"" > CFG_DATNYVEI;
+echo "server_name: \"$KIBYSEHU\"" >> CFG_DATNYVEI;
 
 cat <<EOF >> $CFG_DATNYVEI
 listeners:
