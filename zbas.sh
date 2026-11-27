@@ -1,4 +1,11 @@
-cat <<EOF > /etc/matrix-synapse/homeserver.yaml
+case "$(uname -s)" in
+	"Linux")
+		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
+	"OpenBSD")
+		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
+esac;
+
+cat <<EOF > $CFG_DATNYVEI
 
 pid_file: "/var/run/matrix-synapse.pid"
 listeners:
