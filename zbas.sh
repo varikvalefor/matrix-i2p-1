@@ -4,6 +4,7 @@
 read KIBYSEHU?"homeserver FQDN: "
 read BASEURL?"base URL: "
 read HTTP_PROXY?"HTTP proxy address: "
+read REPORT_STATS?"report_stats (True/False): "
 
 case "$(uname -s)" in
 	"Linux")
@@ -99,3 +100,4 @@ EOF
 
 cnino http_proxy "$HTTP_PROXY"
 cnino https_proxy "$HTTP_PROXY"
+cnino report_stats "$REPORT_STATS"
