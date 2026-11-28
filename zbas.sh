@@ -1,3 +1,5 @@
+#!/bin/ksh
+
 # *** ni'o na mulno pe'a ***
 # .i la .varik. na co'e ja stidi lo nu jundi
 
