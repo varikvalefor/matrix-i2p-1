@@ -124,9 +124,26 @@ cat <<EOF >> $CFG_DATNYVEI
 trusted_key_servers:
   - server_name: matrix.varikvalefor.i2p
     accept_keys_insecurely: true
+
+# ni'o la .varik. na jinvi le du'u zasti fa lo mapti je ke
+# me'oi .certificate. jatna pe la'oi .I2P.  .i ji'a la .varik. na jinvi
+# le du'u la'oi .TLS. mutce le ka ce'u na'e ronsa kei va'o tu'a la'oi
+# .I2P.
+# .i ku'i la .varik. cu jinvi le du'u la'oi .TLS. co'e ja jai sarcu tu'a
+# la'oi .Matrix. va'o le velcki
+# .i la .varik. na jinvi le du'u xrani fa lo nu curmi lo me'oi .I2P.
+# me'oi .certificate.
+#
+# VARIK does not opine that an appropriate (certificate authority) for
+# I2P exists.  Additionally, VARIK does not opine that TLS is extremely
+# non-redundant with regard to I2P.
+# But VARIK opines that TLS is necessary/whatever for compliance with
+# the specification of Matirx.
+# VARIK does not opine that permitting I2P certificates is harmful.
 federation_verify_certificates: false
 federation_certificate_verification_whitelist:
   - "*.i2p"
+
 EOF
 
 cnino tls_private_key_path "\"$CERT_PAMOI.key\"";
