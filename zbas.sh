@@ -13,8 +13,6 @@ read BASEURL?"base URL: "
 read HTTP_PROXY?"HTTP proxy address: "
 read REPORT_STATS?"report_stats (True/False): "
 
-CERT_PAMOI="/etc/matrix-synapse/kibysehu";
-
 case "$(uname -s)" in
 	"Linux")
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
@@ -22,6 +20,7 @@ case "$(uname -s)" in
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
 		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
 		SKP_DATNYVEI="/etc/matrix-synapse/homeserver.signing.key";
+		CERT_PAMOI="/etc/matrix-synapse/kibysehu";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
@@ -29,6 +28,7 @@ case "$(uname -s)" in
 		read LOGCFG_DATNYVEI?"log_config: ";
 		MSP_DATNYVEI="/var/synapse/media_store";
 		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
+		CERT_PAMOI="/var/synapse/kibysehu";
 		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
 esac;
 
