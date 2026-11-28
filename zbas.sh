@@ -8,10 +8,10 @@ then
 	exit;
 fi
 
-read KIBYSEHU?"homeserver FQDN: "
-read BASEURL?"base URL: "
-read HTTP_PROXY?"HTTP proxy address: "
-read REPORT_STATS?"report_stats (True/False): "
+read KIBYSEHU?"homeserver FQDN: ";
+read BASEURL?"base URL: ";
+read HTTP_PROXY?"HTTP proxy address: ";
+read REPORT_STATS?"report_stats (True/False): ";
 
 case "$(uname -s)" in
 	"Linux")
