@@ -62,7 +62,11 @@ function cninoM
 	echo "$1" >> $CFG_DATNYVEI;
 }
 
+# | .i rinka lo nu kunti fa lo datnyvei
+#
+# The thing "empties" the file.
 echo -n > $CFG_DATNYVEI;
+
 cnino pid_file "\"$PID_DATNYVEI\"";
 cnino server_name "\"$KIBYSEHU\"";
 cnino public_baseurl "\"$BASEURL\"";
