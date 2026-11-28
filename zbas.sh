@@ -26,7 +26,9 @@ case "$(uname -s)" in
 		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
 		SKP_DATNYVEI="/etc/matrix-synapse/$KIBYSEHU.signing.key";
 		CERT_PAMOI="/etc/matrix-synapse/kibysehu";
-		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
+		CFG_DATNYVEI="/var/run/matrix-synapse.pid";
+
+		NGINX="N";;
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		DB_DATNYVEI="/var/synapse/homeserver.db";
@@ -34,7 +36,10 @@ case "$(uname -s)" in
 		MSP_DATNYVEI="/var/synapse/media_store";
 		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
 		CERT_PAMOI="/var/synapse/kibysehu";
-		CFG_DATNYVEI="/var/synapse/homeserver.yaml";;
+		CFG_DATNYVEI="/var/synapse/homeserver.yaml";
+
+		echo "ni'o la .varik. cu jinvi le du'u lo su'o versiio be lo jai sarcu be lo nu la'oi .Synapse. jai rinka lo me'oi .TLS. co'e be lo se kibyse'u cu co'e ja tolmapti tu'a la'oi .OpenBSD.  .i xu djica lo nu la'oi .NGINX. jai rinka tu'a la'oi .TLS.\n\nVARIK opines that some version of a thing which is necessary for that (Synapse does TLS stuff for clients) is incompatible with OpenBSD.  That (NGINX does TLS stuff) is desired?\n";
+		read NGINX?"nginx (Y/N): ";;
 esac;
 
 openssl req\
@@ -52,6 +57,11 @@ function cnino
 	echo "$1: $2" >> $CFG_DATNYVEI;
 }
 
+function cninoM
+{
+	echo "$1" >> $CFG_DATNYVEI;
+}
+
 echo -n > $CFG_DATNYVEI;
 cnino pid_file "\"$PID_DATNYVEI\"";
 cnino server_name "\"$KIBYSEHU\"";
@@ -62,14 +72,24 @@ listeners:
   - bind_addresses:
     - ::1
     - 127.0.0.1
-    port: 8443
+EOF
+
+if [ "$NGINX" = "Y" ]
+then
+	cninoM "    port: 8008";
+	cninoM "    tls: false";
+else
+	cninoM "    port: 8443";
+	cninoM "    tls: true";
+fi
+
+cat <<EOF >> $CFG_DATNYVEI
     resources:
     - compress: false
       names:
       - client
       - federation
       - keys
-    tls: true
     type: http
     x_forwarded: true
 federation:
@@ -113,3 +133,9 @@ EOF
 cnino http_proxy "$HTTP_PROXY";
 cnino https_proxy "$HTTP_PROXY";
 cnino report_stats "$REPORT_STATS";
+
+if [ "$NGINX" = "Y" ]
+then
+	echo ".i la .varik. cu jinvi le du'u mapti fa lo nu jmina pe'a fi la'o zoi. nginx.conf .zoi.\n\nVARIK opines that \"adding\" (to nginx.conf) the stuff is appropriate.\n";
+	sed -e "s!CMENE!$KIBYSEHU!g" < etc/nginx-etc;
+fi
