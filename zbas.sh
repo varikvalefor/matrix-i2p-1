@@ -80,12 +80,16 @@ EOF
 
 if [ "$NGINX" = "Y" ]
 then
-	cninoM "    port: 8008";
-	cninoM "    tls: false";
+	YAML_PORT="8443";
+	YAML_TLS="true";
 else
-	cninoM "    port: 8443";
-	cninoM "    tls: true";
+	YAML_PORT="8008";
+	YAML_TLS="false";
+else
 fi
+
+cninoM "    port: $YAML_PORT";
+cninoM "    tls: $YAML_PORT";
 
 cat <<EOF >> $CFG_DATNYVEI
     resources:
