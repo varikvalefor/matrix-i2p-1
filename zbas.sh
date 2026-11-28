@@ -150,6 +150,16 @@ cnino tls_private_key_path "\"$CERT_PAMOI.key\"";
 cnino tls_certificate_path "\"$CERT_PAMOI.crt\"";
 
 cat <<EOF >> $CFG_DATNYVEI
+# ni'o la .varik. cu jijyji'i jenai birti le du'u mapti tu'a lo ro
+# kibyse'u  .i zo'e joi lo samselpla be la'oi .Synapse. na mutce le ka
+# ce'u slabu la .varik.
+# .i la .varik. cu jinvi le du'u filri'a lo nu tavla pe'a lo cnino
+# kibyse'u
+#
+# VARIK suspects that the thing applies to all servers.  But VARIK is
+# not certain.  The source code (of Synapse) and whatnot are not very
+# familiar to VARIK.
+# VARIK opines that the thing faciliates federating with new servers.
 accept_keys_insecurely: true
 serve_server_wellknown: true
 
