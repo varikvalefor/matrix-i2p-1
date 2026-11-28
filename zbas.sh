@@ -32,7 +32,7 @@ case "$(uname -s)" in
 	"OpenBSD")
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		DB_DATNYVEI="/var/synapse/homeserver.db";
-		read LOGCFG_DATNYVEI?"log_config: ";
+		LOGCFG_DATNYVEI="/var/synapse/logging.yaml";
 		MSP_DATNYVEI="/var/synapse/media_store";
 		SKP_DATNYVEI="/var/synapse/$KIBYSEHU.signing.key";
 		CERT_PAMOI="/var/synapse/kibysehu";
