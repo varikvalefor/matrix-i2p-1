@@ -15,6 +15,7 @@ read REPORT_STATS?"report_stats (True/False): "
 
 case "$(uname -s)" in
 	"Linux")
+		BASEDIR="/var/run/matrix-synapse"
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
 		LOGCFG_DATNYVEI="/etc/matrix-synapse/log.yaml";
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
@@ -40,17 +41,17 @@ openssl req\
 	-nodes\
 	-keyout $CERT_PAMOI.key\
 	-out $CERT_PAMOI.crt \
-	-subj "/CN=$KIBYSEHU"
+	-subj "/CN=$KIBYSEHU";
 
 function cnino
 {
 	echo "$1: $2" >> $CFG_DATNYVEI;
 }
 
-echo > $CFG_DATNYVEI
-cnino pid_file "\"$PID_DATNYVEI\""
-cnino server_name "\"$KIBYSEHU\""
-cnino public_baseurl "\"$BASEURL\""
+echo > $CFG_DATNYVEI;
+cnino pid_file "\"$PID_DATNYVEI\"";
+cnino server_name "\"$KIBYSEHU\"";
+cnino public_baseurl "\"$BASEURL\"";
 
 cat <<EOF >> $CFG_DATNYVEI
 listeners:
@@ -96,8 +97,8 @@ federation_certificate_verification_whitelist:
   - "*.i2p"
 EOF
 
-cnino tls_private_key_path "\"$CERT_PAMOI.key\""
-cnino tls_certificate_path "\"$CERT_PAMOI.crt\""
+cnino tls_private_key_path "\"$CERT_PAMOI.key\"";
+cnino tls_certificate_path "\"$CERT_PAMOI.crt\"";
 
 cat <<EOF >> $CFG_DATNYVEI
 accept_keys_insecurely: true
@@ -105,6 +106,6 @@ serve_server_wellknown: true
 
 EOF
 
-cnino http_proxy "$HTTP_PROXY"
-cnino https_proxy "$HTTP_PROXY"
-cnino report_stats "$REPORT_STATS"
+cnino http_proxy "$HTTP_PROXY";
+cnino https_proxy "$HTTP_PROXY";
+cnino report_stats "$REPORT_STATS";
