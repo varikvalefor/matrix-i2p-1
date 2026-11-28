@@ -50,7 +50,7 @@ function cnino
 	echo "$1: $2" >> $CFG_DATNYVEI;
 }
 
-echo > $CFG_DATNYVEI;
+echo -n > $CFG_DATNYVEI;
 cnino pid_file "\"$PID_DATNYVEI\"";
 cnino server_name "\"$KIBYSEHU\"";
 cnino public_baseurl "\"$BASEURL\"";
