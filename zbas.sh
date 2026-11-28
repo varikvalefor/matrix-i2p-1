@@ -19,7 +19,7 @@ case "$(uname -s)" in
 		LOGCFG_DATNYVEI="/etc/matrix-synapse/log.yaml";
 		DB_DATNYVEI="/var/lib/matrix-synapse/homeserver.db";
 		MSP_DATNYVEI="/var/lib/matrix-synapse/media";
-		SKP_DATNYVEI="/etc/matrix-synapse/homeserver.signing.key";
+		SKP_DATNYVEI="/etc/matrix-synapse/$KIBYSEHU.signing.key";
 		CERT_PAMOI="/etc/matrix-synapse/kibysehu";
 		CFG_DATNYVEI="/var/run/matrix-synapse.pid";;
 	"OpenBSD")
