@@ -10,6 +10,8 @@ fi
 
 read KIBYSEHU?"homeserver FQDN: ";
 read BASEURL?"base URL: ";
+
+echo "ni'o la .varik. cu jinvi le du'u lo me'oi .proxy. cu co'e ja jai sarcu tu'a la'oi .I2P.  .i ma judri lo me'oi .I2P. me'oi .proxy.  .i mupli fa zoi zoi. http://127.0.0.1:4444 .zoi.\n\nVARIK opines that a proxy is necessary/whatever for I2P stuff.  What is the address of the I2P proxy?  \"http://127.0.0.1:4444\" is an example.\n"
 read HTTP_PROXY?"HTTP proxy address: ";
 read REPORT_STATS?"report_stats (True/False): ";
 
