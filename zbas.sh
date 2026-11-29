@@ -11,6 +11,8 @@ then
 fi
 
 read KIBYSEHU?"homeserver FQDN: ";
+
+echo "ni'o ma mu'oi zoi. public_baseurl .zoi.  .i la .varik. cu kanpe tu'a zoi zoi. https://$KIBYSEHU/ .zoi.\n\nWhat is the public_baseurl?  VARIK expects \"https://$KIBYSEHU/\".\n";
 read BASEURL?"base URL: ";
 
 echo "ni'o la .varik. cu jinvi le du'u lo me'oi .proxy. cu co'e ja jai sarcu tu'a la'oi .I2P.  .i ma judri lo me'oi .I2P. me'oi .proxy.  .i mupli fa zoi zoi. http://127.0.0.1:4444 .zoi.\n\nVARIK opines that a proxy is necessary/whatever for I2P stuff.  What is the address of the I2P proxy?  \"http://127.0.0.1:4444\" is an example.\n"
