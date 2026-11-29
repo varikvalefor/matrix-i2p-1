@@ -21,6 +21,9 @@ read REPORT_STATS?"report_stats (True/False): ";
 
 case "$(uname -s)" in
 	"Linux")
+		# .i la .varik. cu morji le du'u le me'oi .Debian. kibyse'u je ke jai se zukte be vo'a cu co'e ja zmiku tu'a le datnyvei cmene
+		#
+		# VARIK remembers that the Debian server which is used by VARIK automatically/whateverly creates the file paths.
 		BASEDIR="/var/run/matrix-synapse"
 		PID_DATNYVEI="/var/run/matrix-synapse.pid";
 		LOGCFG_DATNYVEI="/etc/matrix-synapse/log.yaml";
