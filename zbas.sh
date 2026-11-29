@@ -35,6 +35,9 @@ case "$(uname -s)" in
 
 		NGINX="N";;
 	"OpenBSD")
+		# .i la .varik. cu morji le du'u le me'oi .OpenBSD. kibyse'u je ke jai se zukte be vo'a cu co'e ja zmiku tu'a le datnyvei cmene
+		#
+		# VARIK remembers that the OpenBSD server which is used by VARIK automatically/whateverly creates the file paths.
 		PID_DATNYVEI="/var/synapse/homeserver.pid";
 		DB_DATNYVEI="/var/synapse/homeserver.db";
 		LOGCFG_DATNYVEI="/var/synapse/logging.yaml";
