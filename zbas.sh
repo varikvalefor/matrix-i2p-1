@@ -102,7 +102,7 @@ else
 fi
 
 cninoM "    port: $YAML_PORT";
-cninoM "    tls: $YAML_PORT";
+cninoM "    tls: $YAML_TLS";
 
 cat <<EOF >> $CFG_DATNYVEI
     resources:
