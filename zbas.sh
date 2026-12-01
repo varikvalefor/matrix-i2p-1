@@ -50,6 +50,11 @@ case "$(uname -s)" in
 		read NGINX?"nginx (Y/N): ";;
 esac;
 
+# | .i la .varik. cu jinvi le du'u srana fa la'oi .rqXTOf2c. noi ke'a pinka le velcki be fi la'oi .Synapse.
+# .i sa'u la .varik. na jinvi le du'u lo me'oi .certificate. jatna cu jai sarcu tu'a la'oi .I2P.
+#
+# VARIK opines that rqXTOf2c, which is a comment regarding the explanation for Synapse, is relevant.
+# SIMPLIFICATION.  VARIK does not opine that certificate authorities are necessary for I2P stuff.
 openssl req\
 	-newkey rsa:8192\
 	-x509\
@@ -133,6 +138,8 @@ trusted_key_servers:
   - server_name: matrix.varikvalefor.i2p
     accept_keys_insecurely: true
 
+# rqXTOf2c.
+#
 # ni'o la .varik. na jinvi le du'u zasti fa lo mapti je ke
 # me'oi .certificate. jatna pe la'oi .I2P.  .i ji'a la .varik. na jinvi
 # le du'u la'oi .TLS. mutce le ka ce'u na'e ronsa kei va'o tu'a la'oi
