@@ -98,7 +98,6 @@ then
 else
 	YAML_PORT="8008";
 	YAML_TLS="false";
-else
 fi
 
 cninoM "    port: $YAML_PORT";
