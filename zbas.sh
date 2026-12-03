@@ -10,6 +10,7 @@ then
 	exit;
 fi
 
+echo "ni'o ma mulno ke .internet. cmene lo kibyse'u  .i la .varik. kanpe lo nu zo'oi .i2p. ro moi lo'i pagbu\n\nWhat is the FQDN of the server?  VARIK expects that \"i2p\" is the final part.\n";
 read KIBYSEHU?"homeserver FQDN: ";
 
 echo "ni'o ma mu'oi zoi. public_baseurl .zoi.  .i la .varik. cu kanpe tu'a zoi zoi. https://$KIBYSEHU/ .zoi.\n\nWhat is the public_baseurl?  VARIK expects \"https://$KIBYSEHU/\".\n";
