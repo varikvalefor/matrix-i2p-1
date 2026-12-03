@@ -1,8 +1,5 @@
 #!/bin/ksh
 
-# *** ni'o na mulno pe'a ***
-# .i la .varik. na co'e ja stidi lo nu jundi
-
 echo "ni'o la .varik. cu jinvi le du'u la'oi .Synapse. co'e ja jai sarcu tu'a le cmalu proga  .i xu la'oi .Synapse. pagbu lo skami ciste\n\nVARIK opines that Synapse is necessary (for the script) or whatever.  Synapse is installed?\n";
 read synapseI?"synapse (Y/N): ";
 if [ "$synapseI" != Y ]
