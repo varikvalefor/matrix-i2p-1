@@ -134,6 +134,13 @@ cnino signing_key_path "$SKP_DATNYVEI"
 
 cat <<EOF >> $CFG_DATNYVEI
 trusted_key_servers:
+  # | .i la .varik. cu birti lo du'u xu kau sarcu kei naje cu morji le
+  # du'u le cipra kibyse'u cu tavla pe'a lo kibyse'u ba lo nu vo'a jmina
+  # pe'a le srana be la'o zoi. MATRIX.VARIKVALEFOR.I2P. .zoi.
+  #
+  # VARIK is not certain about whether the thing is necessary.  But
+  # VARIK remembers that that (VARIK "adds" the thing regarding
+  # MATRIX.VARIKVALEFOR.I2P.) precedes that the server federates.
   - server_name: matrix.varikvalefor.i2p
     accept_keys_insecurely: true
 
