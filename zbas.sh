@@ -2,7 +2,7 @@
 
 echo "ni'o la .varik. cu jinvi le du'u la'oi .Synapse. co'e ja jai sarcu tu'a le cmalu proga  .i xu la'oi .Synapse. pagbu lo skami ciste\n\nVARIK opines that Synapse is necessary (for the script) or whatever.  Synapse is installed?\n";
 read synapseI?"synapse (Y/N): ";
-[ "$synapseI" != Y ] || exit;
+[ "$synapseI" == Y ] || exit;
 
 echo "ni'o ma mulno ke .internet. cmene lo kibyse'u  .i la .varik. kanpe lo nu zo'oi .i2p. ro moi lo'i pagbu\n.i la .varik. cu jinvi le du'u co'e ja sarcu fa lo su'u lidne lo nu dafsku kei fa lo nu zbasu lo me'oi .I2P. co'e\n\nWhat is the FQDN of the server?  VARIK expects that \"i2p\" is the final part.\nVARIK opines that that (creating an I2P service precedes answering) is necessary/whatever.\n";
 read KIBYSEHU?"homeserver FQDN: ";
