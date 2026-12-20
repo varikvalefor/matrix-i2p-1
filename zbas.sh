@@ -160,7 +160,7 @@ trusted_key_servers:
 # I2P exists.  Additionally, VARIK does not opine that TLS is extremely
 # non-redundant with regard to I2P.
 # But VARIK opines that TLS is necessary/whatever for compliance with
-# the specification of Matirx.
+# the specification of Matrix.
 # VARIK does not opine that permitting I2P certificates is harmful.
 federation_verify_certificates: false
 federation_certificate_verification_whitelist:
