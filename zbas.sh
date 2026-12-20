@@ -200,6 +200,7 @@ then
 	sed -e "s!CMENE!$KIBYSEHU!g" < etc/nginx-etc;
 fi
 
+echo "\n\n.i ji'a la .varik. cu jinvi le du'u mapti fa lo nu jmina pe'a fi le me'oi .I2Pd. velcki\n\nAdditionally, VARIK opines that adding (to the I2Pd configuration) is appropriate.\n";
 echo "[MAYTRICKS]\ntype=server\nhost=$MXKIBYSEHU_IP\ninport=443\nport=8448\nkeys=maytricks.dat";
 echo;
 echo "[MAYTRICKS2]\ntype=server\nhost=$MXKIBYSEHU_IP\ninport=8448\nport=8448\nkeys=maytricks.dat";
