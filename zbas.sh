@@ -14,6 +14,9 @@ echo "ni'o la .varik. cu jinvi le du'u lo me'oi .proxy. cu co'e ja jai sarcu tu'
 read HTTP_PROXY?"HTTP proxy address: ";
 read REPORT_STATS?"report_stats (True/False): ";
 
+echo "ni'o ma me'oi .proxy. judri lo me'oi .Matrix. kibyse'u  .i la .varik. cu kanpe lo nu du la'e zoi zoi. 127.0.0.1 .zoi. va'o lo nu lo me'oi .proxy. kibyse'u cu me'oi .Matrix. kibyse'u\n\nWhat is the address (with regard to the proxy server) of the Matrix server?  VARIK expects that the address is (in the event of that the proxy server is the Matrix server) \"127.0.0.1\".\n"
+read MXKIBYSEHU_IP?"IP address of Matrix server: ";
+
 case "$(uname -s)" in
 	"Linux")
 		# .i la .varik. cu morji le du'u le me'oi .Debian. kibyse'u je ke jai se zukte be vo'a cu co'e ja zmiku tu'a le datnyvei cmene
@@ -197,4 +200,6 @@ then
 	sed -e "s!CMENE!$KIBYSEHU!g" < etc/nginx-etc;
 fi
 
-# TODO: .i xu cadga fa lo nu zbasu zo'e poi frili cumki fa lo nu jmina pe'a ke'a lo me'oi .I2Pd. velcki
+echo "[MAYTRICKS]\ntype=server\nhost=$MXKIBYSEHU_IP\ninport=443\nport=8448\nkeys=maytricks.dat";
+echo;
+echo "[MAYTRICKS2]\ntype=server\nhost=$MXKIBYSEHU_IP\ninport=8448\nport=8448\nkeys=maytricks.dat";
