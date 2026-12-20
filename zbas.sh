@@ -196,3 +196,5 @@ then
 	echo ".i la .varik. cu jinvi le du'u mapti fa lo nu jmina pe'a fi la'o zoi. nginx.conf .zoi.\n\nVARIK opines that \"adding\" (to nginx.conf) the stuff is appropriate.\n";
 	sed -e "s!CMENE!$KIBYSEHU!g" < etc/nginx-etc;
 fi
+
+# TODO: .i xu cadga fa lo nu zbasu zo'e poi frili cumki fa lo nu jmina pe'a ke'a lo me'oi .I2Pd. velcki
