@@ -88,7 +88,7 @@ EOF
 
 if [ "$NGINX" != "Y" ]
 then
-	YAML_PORT="8443";
+	YAML_PORT="8448";
 	YAML_TLS="true";
 else
 	YAML_PORT="8008";
