@@ -4,7 +4,7 @@ echo "ni'o la .varik. cu jinvi le du'u la'oi .Synapse. co'e ja jai sarcu tu'a le
 read synapseI?"synapse (Y/N): ";
 [ "$synapseI" != Y ] || exit;
 
-echo "ni'o ma mulno ke .internet. cmene lo kibyse'u  .i la .varik. kanpe lo nu zo'oi .i2p. ro moi lo'i pagbu\n\nWhat is the FQDN of the server?  VARIK expects that \"i2p\" is the final part.\n";
+echo "ni'o ma mulno ke .internet. cmene lo kibyse'u  .i la .varik. kanpe lo nu zo'oi .i2p. ro moi lo'i pagbu\n.i la .varik. cu jinvi le du'u co'e ja sarcu fa lo su'u lidne lo nu dafsku kei fa lo nu zbasu lo me'oi .I2P. co'e\n\nWhat is the FQDN of the server?  VARIK expects that \"i2p\" is the final part.\n\nVARIK opines that that (creating an I2P service precedes answering) is necessary/whatever.\n";
 read KIBYSEHU?"homeserver FQDN: ";
 
 echo "ni'o ma mu'oi zoi. public_baseurl .zoi.  .i la .varik. cu kanpe tu'a zoi zoi. https://$KIBYSEHU/ .zoi.\n\nWhat is the public_baseurl?  VARIK expects \"https://$KIBYSEHU/\".\n";
