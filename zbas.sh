@@ -86,7 +86,7 @@ listeners:
     - 127.0.0.1
 EOF
 
-if [ "$NGINX" = "Y" ]
+if [ "$NGINX" != "Y" ]
 then
 	YAML_PORT="8443";
 	YAML_TLS="true";
